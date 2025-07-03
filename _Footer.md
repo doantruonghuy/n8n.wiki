@@ -5,7 +5,7 @@
 ### Node Webhook.
     Node Webhook trong n8n là một trong những node quan trọng nhất, đặc biệt là khi bạn muốn các dịch vụ bên ngoài (như Zalo OA) kích hoạt workflow của bạn theo thời gian thực. Node này đóng vai trò là "điểm vào" (entry point) cho workflow.
 
-Dưới đây là giải thích chi tiết các cấu hình chính của Node "Webhook":
+### Dưới đây là giải thích chi tiết các cấu hình chính của Node "Webhook":
 
 Giải thích chi tiết cấu hình Node "Webhook" trong n8n
 Khi bạn thêm một node "Webhook" vào workflow và click vào nó, bạn sẽ thấy các phần cấu hình chính trong tab "Parameters" (Tham số):
